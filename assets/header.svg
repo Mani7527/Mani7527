@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#14121f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#00d4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1b2030" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+
+  <!-- pull-request motif: branches merging -->
+  <g fill="none" stroke="#2f3550" stroke-width="3" stroke-linecap="round">
+    <path d="M860 60 V240"/>
+    <path d="M860 95 C 860 140, 960 120, 960 165 V 205 C 960 230, 860 215, 860 240"/>
+    <path d="M1060 70 V 150 C 1060 190, 960 175, 960 205"/>
+  </g>
+  <g>
+    <circle cx="860" cy="60" r="8" fill="#00d4ff"/>
+    <circle cx="860" cy="240" r="11" fill="#a78bfa"/>
+    <circle cx="860" cy="240" r="20" fill="none" stroke="#a78bfa" stroke-opacity="0.35"/>
+    <circle cx="960" cy="165" r="7" fill="#ff6b35"/>
+    <circle cx="1060" cy="70" r="7" fill="#79ff97"/>
+    <circle cx="960" cy="205" r="6" fill="#00d4ff"/>
+  </g>
+  <text x="1080" y="250" fill="#8b949e" font-size="15" font-family="SFMono-Regular, Consolas, Menlo, monospace">merged ✓</text>
+
+  <text x="70" y="104" fill="#8b949e" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, monospace">$ whoami</text>
+  <text x="66" y="170" fill="#ffffff" font-size="64" font-weight="700">Manikesh</text>
+  <rect x="70" y="190" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="232" fill="#c9d1d9" font-size="22">Open source · Python &amp; AI tooling · Full-stack web</text>
+  <text x="70" y="262" fill="#8b949e" font-size="17">Contributor to MLflow, Haystack, ONNX &amp; RISC-V · Student @ Mirai School of Technology</text>
+</svg>
