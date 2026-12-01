@@ -250,6 +250,7 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 
 **[asyncapi/website](https://github.com/asyncapi/website)**
 
+- [#5943](https://github.com/asyncapi/website/pull/5943) fix: replace placeholder metadata on community dashboard page
 
 </details>
 
