@@ -1,8 +1,8 @@
-name: Generate Profile Cards
+name: Update Profile
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 * * * *" # hourly
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,12 +11,30 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile
+
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update PR sections in README
+        run: |
+          python3 .github/scripts/prs.py
+          if ! git diff --quiet -- README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update pull requests" -- README.md
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate stats and language cards
         run: python3 .github/scripts/stats.py dist

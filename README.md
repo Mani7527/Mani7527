@@ -15,7 +15,11 @@
 
 I'm a student at **Mirai School of Technology** who likes digging into real codebases and fixing the bugs other people trip over.
 
-Most of my time goes into open source: I've had fixes merged into **MLflow**, **Haystack**, **ONNX IR** and the **RISC-V ISA Explorer**, and I have PRs in review across pandas, Docling, WasmEdge, Headlamp, Parse Server and Google's LangExtract. Outside of that I build AI tools that run locally and full-stack web apps.
+<!-- ABOUT:START -->
+
+Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unified-db**, **p5.js-website**, **WasmEdge**, **riscv-isa-explorer**, **headlamp** and more. I have 20 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+
+<!-- ABOUT:END -->
 
 - 🔭 Contributing to Python AI/ML libraries and cloud-native projects
 - 🧠 Learning GenAI in depth: LLM APIs, RAG, vector databases, on-device inference
@@ -25,65 +29,231 @@ Most of my time goes into open source: I've had fixes merged into **MLflow**, **
 
 ## 🌍 Open Source Contributions
 
+<!-- PRS:START -->
+
+### ✅ Merged (15)
+
 <table>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/mlflow/mlflow"><img src="https://github.com/mlflow.png" width="56" alt="MLflow" /></a>
+  <a href="https://github.com/c2siorg/imagelab"><img src="https://github.com/c2siorg.png" width="56" alt="imagelab" /></a>
 </td>
 <td valign="top">
 
-**MLflow** &nbsp;·&nbsp; *merged*<br/>
-<sub>Open source AI engineering platform</sub>
+**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>ImageLab is a standalone tool which supports anyone to get started with image processing related...</sub>
+
+- [#576](https://github.com/c2siorg/imagelab/pull/576) fix(backend): require OpenCV 4 (#572)
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv/riscv-unified-db"><img src="https://github.com/riscv.png" width="56" alt="riscv-unified-db" /></a>
+</td>
+<td valign="top">
+
+**[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Monorepo containing a machine-readable database of the RISC-V specification and artifact...</sub>
+
+- [#2890](https://github.com/riscv/riscv-unified-db/pull/2890) fix(csr): make the senvcfg and henvcfg read masks 64 bits wide
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/processing/p5.js-website"><img src="https://github.com/processing.png" width="56" alt="p5.js-website" /></a>
+</td>
+<td valign="top">
+
+**[processing/p5.js-website](https://github.com/processing/p5.js-website)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>New p5.js website\!</sub>
+
+- [#1673](https://github.com/processing/p5.js-website/pull/1673) Fix broken index.html link in Get Started tutorial
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/WasmEdge/WasmEdge"><img src="https://github.com/WasmEdge.png" width="56" alt="WasmEdge" /></a>
+</td>
+<td valign="top">
+
+**[WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud...</sub>
+
+- [#5676](https://github.com/WasmEdge/WasmEdge/pull/5676) fix(api): check value kinds in the wasm C API
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
+</td>
+<td valign="top">
+
+**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** &nbsp;·&nbsp; *4 merged*<br/>
+<sub>A simple and intuitive approach to visualize RISC-V Extensions and Profiles.</sub>
+
+- [#677](https://github.com/riscv/riscv-isa-explorer/pull/677) fix: read a multi-letter name that follows the single letters in -march
+- [#669](https://github.com/riscv/riscv-isa-explorer/pull/669) fix: enable the vector types an intrinsic uses under Zve subsets
+- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) fix: use integer registers in Zfinx, Zdinx and Zhinx examples
+- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) fix: keep F out of the -march for Zfinx instructions
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
+</td>
+<td valign="top">
+
+**[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>A Kubernetes web UI that is fully-featured, user-friendly and extensible</sub>
+
+- [#8825](https://github.com/kubernetes-sigs/headlamp/pull/8825) frontend: VPAList: Sort CPU and Memory columns by quantity
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/onnx/ir-py"><img src="https://github.com/onnx.png" width="56" alt="ir-py" /></a>
+</td>
+<td valign="top">
+
+**[onnx/ir-py](https://github.com/onnx/ir-py)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Efficient in-memory representation for ONNX, in Python</sub>
+
+- [#554](https://github.com/onnx/ir-py/pull/554) \[convenience\] Fix convert\_attribute for TENSORS built from TensorProtos
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png" width="56" alt="haystack" /></a>
+</td>
+<td valign="top">
+
+**[deepset-ai/haystack](https://github.com/deepset-ai/haystack)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Open-source AI orchestration framework for building context-engineered, production-ready LLM...</sub>
+
+- [#13932](https://github.com/deepset-ai/haystack/pull/13932) fix: raise RouteConditionException for all ConditionalRouter condition errors
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/mlflow/mlflow"><img src="https://github.com/mlflow.png" width="56" alt="mlflow" /></a>
+</td>
+<td valign="top">
+
+**[mlflow/mlflow](https://github.com/mlflow/mlflow)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of...</sub>
 
 - [#28133](https://github.com/mlflow/mlflow/pull/28133) Keep falsy tool outputs when extracting tool calls from traces
-- [#28115](https://github.com/mlflow/mlflow/pull/28115) Escape literal braces in `PromptVersion.to_single_brace_format` *(in review)*
 
 </td>
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png" width="56" alt="Haystack" /></a>
+  <a href="https://github.com/vikash2006-dot/Student-Management-System"><img src="https://github.com/vikash2006-dot.png" width="56" alt="Student-Management-System" /></a>
 </td>
 <td valign="top">
 
-**Haystack (deepset)** &nbsp;·&nbsp; *merged*<br/>
-<sub>LLM orchestration framework</sub>
+**[vikash2006-dot/Student-Management-System](https://github.com/vikash2006-dot/Student-Management-System)** &nbsp;·&nbsp; *2 merged*
 
-- [#13932](https://github.com/deepset-ai/haystack/pull/13932) Raise `RouteConditionException` for all `ConditionalRouter` condition errors
-- [#13967](https://github.com/deepset-ai/haystack/pull/13967) Make `DocumentCleaner` pick repeated substrings deterministically *(in review)*
+- [#10](https://github.com/vikash2006-dot/Student-Management-System/pull/10) feat: Implement user registration and login functionality (#5)
+- [#9](https://github.com/vikash2006-dot/Student-Management-System/pull/9) feat: Implement View All Students (#1)
 
 </td>
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/onnx/ir-py"><img src="https://github.com/onnx.png" width="56" alt="ONNX" /></a>
+  <a href="https://github.com/layer5io/layer5"><img src="https://github.com/layer5io.png" width="56" alt="layer5" /></a>
 </td>
 <td valign="top">
 
-**ONNX IR** &nbsp;·&nbsp; *merged*<br/>
-<sub>In-memory representation for ONNX, in Python</sub>
+**[layer5io/layer5](https://github.com/layer5io/layer5)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Layer5, expect more from your infrastructure</sub>
 
-- [#554](https://github.com/onnx/ir-py/pull/554) Fix `convert_attribute` for TENSORS built from TensorProtos
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
-  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="RISC-V" /></a>
-</td>
-<td valign="top">
-
-**RISC-V ISA Explorer** &nbsp;·&nbsp; *merged*<br/>
-<sub>Visualizer for RISC-V extensions and profiles</sub>
-
-- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) Use integer registers in Zfinx, Zdinx and Zhinx examples
-- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) Keep F out of the `-march` for Zfinx instructions
+- [#7629](https://github.com/layer5io/layer5/pull/7629) Add rishi raj member
 
 </td>
 </tr>
 </table>
 
-**In review:** [pandas](https://github.com/pandas-dev/pandas/pull/72327) · [Docling](https://github.com/docling-project/docling/pull/5590) · [docling-core](https://github.com/docling-project/docling-core/pull/1073) · [WasmEdge](https://github.com/WasmEdge/WasmEdge/pull/5676) · [Headlamp](https://github.com/kubernetes-sigs/headlamp/pull/8825) · [LangExtract](https://github.com/google/langextract/pull/634) · [Parse Server](https://github.com/parse-community/parse-server/pull/10898) · [Parse Dashboard](https://github.com/parse-community/parse-dashboard/pull/3532) · [AsyncAPI](https://github.com/asyncapi/website/pull/5943) · [p5.js](https://github.com/processing/p5.js-website/pull/1673)
+### 🔍 In review (20)
+
+<details>
+<summary>Show open pull requests</summary>
+
+**[processing/p5.js-website](https://github.com/processing/p5.js-website)**
+
+- [#1679](https://github.com/processing/p5.js-website/pull/1679) This change will fix the RiveScript documentation link and Hugging Face broken link
+
+**[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)**
+
+- [#2895](https://github.com/riscv/riscv-unified-db/pull/2895) fix(isa): make fround.s round correctly
+- [#2888](https://github.com/riscv/riscv-unified-db/pull/2888) fix(csr): apply henvcfg.SSE to senvcfg.SSE only when V=1
+
+**[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)**
+
+- [#8893](https://github.com/kubernetes-sigs/headlamp/pull/8893) frontend: LogsButton: Sort log lines by fractional seconds
+
+**[AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX)**
+
+- [#3146](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3146) Fix overflow in incrementName for long numeric suffixes
+
+**[openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai)**
+
+- [#5057](https://github.com/openvinotoolkit/openvino.genai/pull/5057) \[llm\_bench\] Clamp memory sampler variance at zero before sqrt
+
+**[deepset-ai/haystack](https://github.com/deepset-ai/haystack)**
+
+- [#13967](https://github.com/deepset-ai/haystack/pull/13967) fix: make DocumentCleaner pick repeated substrings deterministically
+
+**[docling-project/docling-core](https://github.com/docling-project/docling-core)**
+
+- [#1073](https://github.com/docling-project/docling-core/pull/1073) fix(doctags): emit lcel/ucel for the edge slots of 2D spanning cells
+
+**[docling-project/docling](https://github.com/docling-project/docling)**
+
+- [#5590](https://github.com/docling-project/docling/pull/5590) fix(email): keep the body apart from the text of an attached message
+
+**[pandas-dev/pandas](https://github.com/pandas-dev/pandas)**
+
+- [#72327](https://github.com/pandas-dev/pandas/pull/72327) TST: add shift(freq=DateOffset) test across a DST transition (GH#57837)
+- [#72325](https://github.com/pandas-dev/pandas/pull/72325) TST: add read\_csv integer dtype boundary tests (GH#47167)
+
+**[mlflow/mlflow](https://github.com/mlflow/mlflow)**
+
+- [#28115](https://github.com/mlflow/mlflow/pull/28115) Escape literal braces in PromptVersion.to\_single\_brace\_format
+
+**[google/langextract](https://github.com/google/langextract)**
+
+- [#634](https://github.com/google/langextract/pull/634) Reject a header-only CSV in Dataset.load
+- [#633](https://github.com/google/langextract/pull/633) Keep an opening quote with the sentence it starts
+
+**[expressjs/body-parser](https://github.com/expressjs/body-parser)**
+
+- [#794](https://github.com/expressjs/body-parser/pull/794) docs: remove archived connect-multiparty from multipart modules list
+
+**[parse-community/parse-server](https://github.com/parse-community/parse-server)**
+
+- [#10900](https://github.com/parse-community/parse-server/pull/10900) fix: Build Cloud Function and trigger log messages only when their log level is enabled
+- [#10899](https://github.com/parse-community/parse-server/pull/10899) fix: Query constraints on objectId, sessionToken, \_rperm, \_wperm and authData skip operator validation with MongoDB
+- [#10898](https://github.com/parse-community/parse-server/pull/10898) fix: Invalid $regex query returns HTTP 500 instead of client error with MongoDB
+
+**[parse-community/parse-dashboard](https://github.com/parse-community/parse-dashboard)**
+
+- [#3532](https://github.com/parse-community/parse-dashboard/pull/3532) fix: Data browser saves an edited cell to the clicked row instead of the edited row
+
+**[asyncapi/website](https://github.com/asyncapi/website)**
+
+
+</details>
+
+<!-- PRS:END -->
 
 ---
 
@@ -164,8 +334,13 @@ Team project for managing student records.
 
 ## 🏆 Highlights
 
-- ✅ **Merged PRs** in MLflow, Haystack, ONNX IR and RISC-V ISA Explorer
-- 🔍 **15+ open PRs** across pandas, Docling, WasmEdge, Headlamp, Parse, LangExtract and more
+<!-- COUNTS:START -->
+
+- ✅ **15 merged PRs** across 11 projects
+- 🔍 **20 open PRs** in review across 15 projects
+
+<!-- COUNTS:END -->
+
 - 🧪 Built a fully local voice-notes assistant with Whisper + Qwen3 on OpenVINO
 - 💻 Competitive programming on [LeetCode](https://leetcode.com/u/Mani16575/) and [Codeforces](https://codeforces.com/profile/Mani16575)
 
