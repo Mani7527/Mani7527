@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unified-db**, **p5.js-website**, **WasmEdge**, **riscv-isa-explorer**, **headlamp** and more. I have 20 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **pandas**, **haystack**, **imagelab**, **riscv-unified-db**, **p5.js-website** and more. I have 22 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,55 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 
 <!-- PRS:START -->
 
-### ✅ Merged (15)
+### ✅ Merged (20)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
+</td>
+<td valign="top">
+
+**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** &nbsp;·&nbsp; *7 merged*<br/>
+<sub>A simple and intuitive approach to visualize RISC-V Extensions and Profiles.</sub>
+
+- [#694](https://github.com/riscv/riscv-isa-explorer/pull/694) fix(share): keep a text value that looks like a number
+- [#693](https://github.com/riscv/riscv-isa-explorer/pull/693) fix(params): report a value that is not a list instead of throwing
+- [#692](https://github.com/riscv/riscv-isa-explorer/pull/692) fix(import): compare UDB config versions as UDB does
+- [#677](https://github.com/riscv/riscv-isa-explorer/pull/677) fix: read a multi-letter name that follows the single letters in -march
+- [#669](https://github.com/riscv/riscv-isa-explorer/pull/669) fix: enable the vector types an intrinsic uses under Zve subsets
+- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) fix: use integer registers in Zfinx, Zdinx and Zhinx examples
+- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) fix: keep F out of the -march for Zfinx instructions
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/pandas-dev/pandas"><img src="https://github.com/pandas-dev.png" width="56" alt="pandas" /></a>
+</td>
+<td valign="top">
+
+**[pandas-dev/pandas](https://github.com/pandas-dev/pandas)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Flexible and powerful data analysis / manipulation library for Python, providing labeled data...</sub>
+
+- [#72327](https://github.com/pandas-dev/pandas/pull/72327) TST: add shift(freq=DateOffset) test across a DST transition (GH#57837)
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png" width="56" alt="haystack" /></a>
+</td>
+<td valign="top">
+
+**[deepset-ai/haystack](https://github.com/deepset-ai/haystack)** &nbsp;·&nbsp; *2 merged*<br/>
+<sub>Open-source AI orchestration framework for building context-engineered, production-ready LLM...</sub>
+
+- [#13967](https://github.com/deepset-ai/haystack/pull/13967) fix: make DocumentCleaner pick repeated substrings deterministically
+- [#13932](https://github.com/deepset-ai/haystack/pull/13932) fix: raise RouteConditionException for all ConditionalRouter condition errors
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/c2siorg/imagelab"><img src="https://github.com/c2siorg.png" width="56" alt="imagelab" /></a>
@@ -88,22 +134,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
-</td>
-<td valign="top">
-
-**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** &nbsp;·&nbsp; *4 merged*<br/>
-<sub>A simple and intuitive approach to visualize RISC-V Extensions and Profiles.</sub>
-
-- [#677](https://github.com/riscv/riscv-isa-explorer/pull/677) fix: read a multi-letter name that follows the single letters in -march
-- [#669](https://github.com/riscv/riscv-isa-explorer/pull/669) fix: enable the vector types an intrinsic uses under Zve subsets
-- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) fix: use integer registers in Zfinx, Zdinx and Zhinx examples
-- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) fix: keep F out of the -march for Zfinx instructions
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
 </td>
 <td valign="top">
@@ -125,19 +155,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 <sub>Efficient in-memory representation for ONNX, in Python</sub>
 
 - [#554](https://github.com/onnx/ir-py/pull/554) \[convenience\] Fix convert\_attribute for TENSORS built from TensorProtos
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
-  <a href="https://github.com/deepset-ai/haystack"><img src="https://github.com/deepset-ai.png" width="56" alt="haystack" /></a>
-</td>
-<td valign="top">
-
-**[deepset-ai/haystack](https://github.com/deepset-ai/haystack)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>Open-source AI orchestration framework for building context-engineered, production-ready LLM...</sub>
-
-- [#13932](https://github.com/deepset-ai/haystack/pull/13932) fix: raise RouteConditionException for all ConditionalRouter condition errors
 
 </td>
 </tr>
@@ -182,10 +199,20 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 </tr>
 </table>
 
-### 🔍 In review (20)
+### 🔍 In review (22)
 
 <details>
 <summary>Show open pull requests</summary>
+
+**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)**
+
+- [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
+- [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
+- [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
+
+**[WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge)**
+
+- [#5708](https://github.com/WasmEdge/WasmEdge/pull/5708) fix(driver): return the proc\_exit status in reactor mode
 
 **[processing/p5.js-website](https://github.com/processing/p5.js-website)**
 
@@ -208,10 +235,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 
 - [#5057](https://github.com/openvinotoolkit/openvino.genai/pull/5057) \[llm\_bench\] Clamp memory sampler variance at zero before sqrt
 
-**[deepset-ai/haystack](https://github.com/deepset-ai/haystack)**
-
-- [#13967](https://github.com/deepset-ai/haystack/pull/13967) fix: make DocumentCleaner pick repeated substrings deterministically
-
 **[docling-project/docling-core](https://github.com/docling-project/docling-core)**
 
 - [#1073](https://github.com/docling-project/docling-core/pull/1073) fix(doctags): emit lcel/ucel for the edge slots of 2D spanning cells
@@ -222,7 +245,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **riscv-unif
 
 **[pandas-dev/pandas](https://github.com/pandas-dev/pandas)**
 
-- [#72327](https://github.com/pandas-dev/pandas/pull/72327) TST: add shift(freq=DateOffset) test across a DST transition (GH#57837)
 - [#72325](https://github.com/pandas-dev/pandas/pull/72325) TST: add read\_csv integer dtype boundary tests (GH#47167)
 
 **[mlflow/mlflow](https://github.com/mlflow/mlflow)**
@@ -337,8 +359,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **15 merged PRs** across 11 projects
-- 🔍 **20 open PRs** in review across 15 projects
+- ✅ **20 merged PRs** across 12 projects
+- 🔍 **22 open PRs** in review across 16 projects
 
 <!-- COUNTS:END -->
 
