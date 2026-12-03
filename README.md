@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **pandas**, **haystack**, **imagelab**, **riscv-unified-db**, **p5.js-website** and more. I have 22 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-explorer**, **pandas**, **haystack**, **imagelab**, **riscv-unified-db** and more. I have 27 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,23 @@ Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **
 
 <!-- PRS:START -->
 
-### ✅ Merged (20)
+### ✅ Merged (21)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/mlflow/mlflow"><img src="https://github.com/mlflow.png" width="56" alt="mlflow" /></a>
+</td>
+<td valign="top">
+
+**[mlflow/mlflow](https://github.com/mlflow/mlflow)** &nbsp;·&nbsp; *2 merged*<br/>
+<sub>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of...</sub>
+
+- [#28115](https://github.com/mlflow/mlflow/pull/28115) Escape literal braces in PromptVersion.to\_single\_brace\_format
+- [#28133](https://github.com/mlflow/mlflow/pull/28133) Keep falsy tool outputs when extracting tool calls from traces
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
@@ -160,19 +174,6 @@ Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/mlflow/mlflow"><img src="https://github.com/mlflow.png" width="56" alt="mlflow" /></a>
-</td>
-<td valign="top">
-
-**[mlflow/mlflow](https://github.com/mlflow/mlflow)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of...</sub>
-
-- [#28133](https://github.com/mlflow/mlflow/pull/28133) Keep falsy tool outputs when extracting tool calls from traces
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/vikash2006-dot/Student-Management-System"><img src="https://github.com/vikash2006-dot.png" width="56" alt="Student-Management-System" /></a>
 </td>
 <td valign="top">
@@ -199,10 +200,28 @@ Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **
 </tr>
 </table>
 
-### 🔍 In review (22)
+### 🔍 In review (27)
 
 <details>
 <summary>Show open pull requests</summary>
+
+**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)**
+
+- [#719](https://github.com/riscv/riscv-isa-explorer/pull/719) fix(params): read true and false in a list of booleans
+- [#715](https://github.com/riscv/riscv-isa-explorer/pull/715) fix(search): open an equivalent instruction after a search
+
+**[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)**
+
+- [#451](https://github.com/riscv/riscv-opcodes/pull/451) Include Zfhmin instructions in Zfh
+- [#450](https://github.com/riscv/riscv-opcodes/pull/450) Fix RV64-only ssamoswap.d placement
+
+**[riscv-software-src/riscv-isa-sim](https://github.com/riscv-software-src/riscv-isa-sim)**
+
+- [#2652](https://github.com/riscv-software-src/riscv-isa-sim/pull/2652) disasm: fix vector immediate signedness and vfwmaccbf16 operand order
+
+**[kubernetes-sigs/lws](https://github.com/kubernetes-sigs/lws)**
+
+- [#1397](https://github.com/kubernetes-sigs/lws/pull/1397) docs: restore Volcano gang scheduling example
 
 **[c2siorg/imagelab](https://github.com/c2siorg/imagelab)**
 
@@ -246,10 +265,6 @@ Most of my time goes into open source. Recent merges: **riscv-isa-explorer**, **
 **[pandas-dev/pandas](https://github.com/pandas-dev/pandas)**
 
 - [#72325](https://github.com/pandas-dev/pandas/pull/72325) TST: add read\_csv integer dtype boundary tests (GH#47167)
-
-**[mlflow/mlflow](https://github.com/mlflow/mlflow)**
-
-- [#28115](https://github.com/mlflow/mlflow/pull/28115) Escape literal braces in PromptVersion.to\_single\_brace\_format
 
 **[google/langextract](https://github.com/google/langextract)**
 
@@ -359,8 +374,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **20 merged PRs** across 12 projects
-- 🔍 **22 open PRs** in review across 16 projects
+- ✅ **21 merged PRs** across 12 projects
+- 🔍 **27 open PRs** in review across 19 projects
 
 <!-- COUNTS:END -->
 
