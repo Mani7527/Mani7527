@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-explorer**, **pandas**, **haystack**, **imagelab**, **riscv-unified-db** and more. I have 27 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser**, **riscv-isa-explorer**, **mlflow** and more. I have 21 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,83 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 
 <!-- PRS:START -->
 
-### ✅ Merged (21)
+### ✅ Merged (27)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/WasmEdge/WasmEdge"><img src="https://github.com/WasmEdge.png" width="56" alt="WasmEdge" /></a>
+</td>
+<td valign="top">
+
+**[WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge)** &nbsp;·&nbsp; *2 merged*<br/>
+<sub>WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud...</sub>
+
+- [#5708](https://github.com/WasmEdge/WasmEdge/pull/5708) fix(driver): return the proc\_exit status in reactor mode
+- [#5676](https://github.com/WasmEdge/WasmEdge/pull/5676) fix(api): check value kinds in the wasm C API
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv-software-src/riscv-isa-sim"><img src="https://github.com/riscv-software-src.png" width="56" alt="riscv-isa-sim" /></a>
+</td>
+<td valign="top">
+
+**[riscv-software-src/riscv-isa-sim](https://github.com/riscv-software-src/riscv-isa-sim)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Spike, a RISC-V ISA Simulator</sub>
+
+- [#2652](https://github.com/riscv-software-src/riscv-isa-sim/pull/2652) disasm: fix vector immediate signedness and vfwmaccbf16 operand order
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv/riscv-opcodes"><img src="https://github.com/riscv.png" width="56" alt="riscv-opcodes" /></a>
+</td>
+<td valign="top">
+
+**[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>RISC-V Opcodes</sub>
+
+- [#450](https://github.com/riscv/riscv-opcodes/pull/450) Fix RV64-only ssamoswap.d placement
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/expressjs/body-parser"><img src="https://github.com/expressjs.png" width="56" alt="body-parser" /></a>
+</td>
+<td valign="top">
+
+**[expressjs/body-parser](https://github.com/expressjs/body-parser)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Node.js body parsing middleware</sub>
+
+- [#794](https://github.com/expressjs/body-parser/pull/794) docs: remove archived connect-multiparty from multipart modules list
+
+</td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
+</td>
+<td valign="top">
+
+**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** &nbsp;·&nbsp; *9 merged*<br/>
+<sub>A simple and intuitive approach to visualize RISC-V Extensions and Profiles.</sub>
+
+- [#715](https://github.com/riscv/riscv-isa-explorer/pull/715) fix(search): open an equivalent instruction after a search
+- [#719](https://github.com/riscv/riscv-isa-explorer/pull/719) fix(params): read true and false in a list of booleans
+- [#694](https://github.com/riscv/riscv-isa-explorer/pull/694) fix(share): keep a text value that looks like a number
+- [#693](https://github.com/riscv/riscv-isa-explorer/pull/693) fix(params): report a value that is not a list instead of throwing
+- [#692](https://github.com/riscv/riscv-isa-explorer/pull/692) fix(import): compare UDB config versions as UDB does
+- [#677](https://github.com/riscv/riscv-isa-explorer/pull/677) fix: read a multi-letter name that follows the single letters in -march
+- [#669](https://github.com/riscv/riscv-isa-explorer/pull/669) fix: enable the vector types an intrinsic uses under Zve subsets
+- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) fix: use integer registers in Zfinx, Zdinx and Zhinx examples
+- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) fix: keep F out of the -march for Zfinx instructions
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/mlflow/mlflow"><img src="https://github.com/mlflow.png" width="56" alt="mlflow" /></a>
@@ -45,25 +119,6 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 
 - [#28115](https://github.com/mlflow/mlflow/pull/28115) Escape literal braces in PromptVersion.to\_single\_brace\_format
 - [#28133](https://github.com/mlflow/mlflow/pull/28133) Keep falsy tool outputs when extracting tool calls from traces
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
-  <a href="https://github.com/riscv/riscv-isa-explorer"><img src="https://github.com/riscv.png" width="56" alt="riscv-isa-explorer" /></a>
-</td>
-<td valign="top">
-
-**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** &nbsp;·&nbsp; *7 merged*<br/>
-<sub>A simple and intuitive approach to visualize RISC-V Extensions and Profiles.</sub>
-
-- [#694](https://github.com/riscv/riscv-isa-explorer/pull/694) fix(share): keep a text value that looks like a number
-- [#693](https://github.com/riscv/riscv-isa-explorer/pull/693) fix(params): report a value that is not a list instead of throwing
-- [#692](https://github.com/riscv/riscv-isa-explorer/pull/692) fix(import): compare UDB config versions as UDB does
-- [#677](https://github.com/riscv/riscv-isa-explorer/pull/677) fix: read a multi-letter name that follows the single letters in -march
-- [#669](https://github.com/riscv/riscv-isa-explorer/pull/669) fix: enable the vector types an intrinsic uses under Zve subsets
-- [#651](https://github.com/riscv/riscv-isa-explorer/pull/651) fix: use integer registers in Zfinx, Zdinx and Zhinx examples
-- [#639](https://github.com/riscv/riscv-isa-explorer/pull/639) fix: keep F out of the -march for Zfinx instructions
 
 </td>
 </tr>
@@ -135,19 +190,6 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/WasmEdge/WasmEdge"><img src="https://github.com/WasmEdge.png" width="56" alt="WasmEdge" /></a>
-</td>
-<td valign="top">
-
-**[WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud...</sub>
-
-- [#5676](https://github.com/WasmEdge/WasmEdge/pull/5676) fix(api): check value kinds in the wasm C API
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
 </td>
 <td valign="top">
@@ -200,24 +242,14 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 </tr>
 </table>
 
-### 🔍 In review (27)
+### 🔍 In review (21)
 
 <details>
 <summary>Show open pull requests</summary>
 
-**[riscv/riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)**
-
-- [#719](https://github.com/riscv/riscv-isa-explorer/pull/719) fix(params): read true and false in a list of booleans
-- [#715](https://github.com/riscv/riscv-isa-explorer/pull/715) fix(search): open an equivalent instruction after a search
-
 **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)**
 
 - [#451](https://github.com/riscv/riscv-opcodes/pull/451) Include Zfhmin instructions in Zfh
-- [#450](https://github.com/riscv/riscv-opcodes/pull/450) Fix RV64-only ssamoswap.d placement
-
-**[riscv-software-src/riscv-isa-sim](https://github.com/riscv-software-src/riscv-isa-sim)**
-
-- [#2652](https://github.com/riscv-software-src/riscv-isa-sim/pull/2652) disasm: fix vector immediate signedness and vfwmaccbf16 operand order
 
 **[kubernetes-sigs/lws](https://github.com/kubernetes-sigs/lws)**
 
@@ -228,10 +260,6 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 - [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
 - [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
 - [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
-
-**[WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge)**
-
-- [#5708](https://github.com/WasmEdge/WasmEdge/pull/5708) fix(driver): return the proc\_exit status in reactor mode
 
 **[processing/p5.js-website](https://github.com/processing/p5.js-website)**
 
@@ -270,10 +298,6 @@ Most of my time goes into open source. Recent merges: **mlflow**, **riscv-isa-ex
 
 - [#634](https://github.com/google/langextract/pull/634) Reject a header-only CSV in Dataset.load
 - [#633](https://github.com/google/langextract/pull/633) Keep an opening quote with the sentence it starts
-
-**[expressjs/body-parser](https://github.com/expressjs/body-parser)**
-
-- [#794](https://github.com/expressjs/body-parser/pull/794) docs: remove archived connect-multiparty from multipart modules list
 
 **[parse-community/parse-server](https://github.com/parse-community/parse-server)**
 
@@ -374,8 +398,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **21 merged PRs** across 12 projects
-- 🔍 **27 open PRs** in review across 19 projects
+- ✅ **27 merged PRs** across 15 projects
+- 🔍 **21 open PRs** in review across 15 projects
 
 <!-- COUNTS:END -->
 
