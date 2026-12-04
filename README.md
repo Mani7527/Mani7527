@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser**, **riscv-isa-explorer**, **mlflow** and more. I have 21 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser**, **riscv-isa-explorer** and more. I have 20 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,23 @@ Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-
 
 <!-- PRS:START -->
 
-### ✅ Merged (27)
+### ✅ Merged (28)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/processing/p5.js-website"><img src="https://github.com/processing.png" width="56" alt="p5.js-website" /></a>
+</td>
+<td valign="top">
+
+**[processing/p5.js-website](https://github.com/processing/p5.js-website)** &nbsp;·&nbsp; *2 merged*<br/>
+<sub>New p5.js website\!</sub>
+
+- [#1679](https://github.com/processing/p5.js-website/pull/1679) This change will fix the RiveScript documentation link and Hugging Face broken link
+- [#1673](https://github.com/processing/p5.js-website/pull/1673) Fix broken index.html link in Get Started tutorial
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/WasmEdge/WasmEdge"><img src="https://github.com/WasmEdge.png" width="56" alt="WasmEdge" /></a>
@@ -177,19 +191,6 @@ Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/processing/p5.js-website"><img src="https://github.com/processing.png" width="56" alt="p5.js-website" /></a>
-</td>
-<td valign="top">
-
-**[processing/p5.js-website](https://github.com/processing/p5.js-website)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>New p5.js website\!</sub>
-
-- [#1673](https://github.com/processing/p5.js-website/pull/1673) Fix broken index.html link in Get Started tutorial
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
 </td>
 <td valign="top">
@@ -242,7 +243,7 @@ Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-
 </tr>
 </table>
 
-### 🔍 In review (21)
+### 🔍 In review (20)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -260,10 +261,6 @@ Most of my time goes into open source. Recent merges: **WasmEdge**, **riscv-isa-
 - [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
 - [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
 - [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
-
-**[processing/p5.js-website](https://github.com/processing/p5.js-website)**
-
-- [#1679](https://github.com/processing/p5.js-website/pull/1679) This change will fix the RiveScript documentation link and Hugging Face broken link
 
 **[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)**
 
@@ -398,8 +395,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **27 merged PRs** across 15 projects
-- 🔍 **21 open PRs** in review across 15 projects
+- ✅ **28 merged PRs** across 15 projects
+- 🔍 **20 open PRs** in review across 14 projects
 
 <!-- COUNTS:END -->
 
