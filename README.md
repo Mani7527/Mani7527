@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser**, **riscv-isa-explorer** and more. I have 20 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser** and more. I have 19 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,23 @@ Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmE
 
 <!-- PRS:START -->
 
-### ✅ Merged (28)
+### ✅ Merged (29)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
+</td>
+<td valign="top">
+
+**[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)** &nbsp;·&nbsp; *2 merged*<br/>
+<sub>A Kubernetes web UI that is fully-featured, user-friendly and extensible</sub>
+
+- [#8893](https://github.com/kubernetes-sigs/headlamp/pull/8893) frontend: LogsButton: Sort log lines by fractional seconds
+- [#8825](https://github.com/kubernetes-sigs/headlamp/pull/8825) frontend: VPAList: Sort CPU and Memory columns by quantity
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/processing/p5.js-website"><img src="https://github.com/processing.png" width="56" alt="p5.js-website" /></a>
@@ -191,19 +205,6 @@ Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmE
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
-</td>
-<td valign="top">
-
-**[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>A Kubernetes web UI that is fully-featured, user-friendly and extensible</sub>
-
-- [#8825](https://github.com/kubernetes-sigs/headlamp/pull/8825) frontend: VPAList: Sort CPU and Memory columns by quantity
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/onnx/ir-py"><img src="https://github.com/onnx.png" width="56" alt="ir-py" /></a>
 </td>
 <td valign="top">
@@ -243,7 +244,7 @@ Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmE
 </tr>
 </table>
 
-### 🔍 In review (20)
+### 🔍 In review (19)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -266,10 +267,6 @@ Most of my time goes into open source. Recent merges: **p5.js-website**, **WasmE
 
 - [#2895](https://github.com/riscv/riscv-unified-db/pull/2895) fix(isa): make fround.s round correctly
 - [#2888](https://github.com/riscv/riscv-unified-db/pull/2888) fix(csr): apply henvcfg.SSE to senvcfg.SSE only when V=1
-
-**[kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp)**
-
-- [#8893](https://github.com/kubernetes-sigs/headlamp/pull/8893) frontend: LogsButton: Sort log lines by fractional seconds
 
 **[AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX)**
 
@@ -395,8 +392,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **28 merged PRs** across 15 projects
-- 🔍 **20 open PRs** in review across 14 projects
+- ✅ **29 merged PRs** across 15 projects
+- 🔍 **19 open PRs** in review across 13 projects
 
 <!-- COUNTS:END -->
 
