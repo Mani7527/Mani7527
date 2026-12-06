@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes**, **body-parser** and more. I have 19 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes** and more. I have 17 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,24 @@ Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-webs
 
 <!-- PRS:START -->
 
-### ✅ Merged (29)
+### ✅ Merged (31)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/c2siorg/imagelab"><img src="https://github.com/c2siorg.png" width="56" alt="imagelab" /></a>
+</td>
+<td valign="top">
+
+**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)** &nbsp;·&nbsp; *3 merged*<br/>
+<sub>ImageLab is a standalone tool which supports anyone to get started with image processing related...</sub>
+
+- [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
+- [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
+- [#576](https://github.com/c2siorg/imagelab/pull/576) fix(backend): require OpenCV 4 (#572)
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/kubernetes-sigs/headlamp"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="headlamp" /></a>
@@ -179,19 +194,6 @@ Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-webs
 </tr>
 <tr>
 <td width="80" align="center" valign="top">
-  <a href="https://github.com/c2siorg/imagelab"><img src="https://github.com/c2siorg.png" width="56" alt="imagelab" /></a>
-</td>
-<td valign="top">
-
-**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)** &nbsp;·&nbsp; *1 merged*<br/>
-<sub>ImageLab is a standalone tool which supports anyone to get started with image processing related...</sub>
-
-- [#576](https://github.com/c2siorg/imagelab/pull/576) fix(backend): require OpenCV 4 (#572)
-
-</td>
-</tr>
-<tr>
-<td width="80" align="center" valign="top">
   <a href="https://github.com/riscv/riscv-unified-db"><img src="https://github.com/riscv.png" width="56" alt="riscv-unified-db" /></a>
 </td>
 <td valign="top">
@@ -244,7 +246,7 @@ Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-webs
 </tr>
 </table>
 
-### 🔍 In review (19)
+### 🔍 In review (17)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -260,8 +262,6 @@ Most of my time goes into open source. Recent merges: **headlamp**, **p5.js-webs
 **[c2siorg/imagelab](https://github.com/c2siorg/imagelab)**
 
 - [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
-- [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
-- [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
 
 **[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)**
 
@@ -392,8 +392,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **29 merged PRs** across 15 projects
-- 🔍 **19 open PRs** in review across 13 projects
+- ✅ **31 merged PRs** across 15 projects
+- 🔍 **17 open PRs** in review across 13 projects
 
 <!-- COUNTS:END -->
 
