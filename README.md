@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes** and more. I have 17 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes** and more. I have 16 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,7 +31,7 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 
 <!-- PRS:START -->
 
-### ✅ Merged (31)
+### ✅ Merged (32)
 
 <table>
 <tr>
@@ -40,9 +40,10 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 </td>
 <td valign="top">
 
-**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)** &nbsp;·&nbsp; *3 merged*<br/>
+**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)** &nbsp;·&nbsp; *4 merged*<br/>
 <sub>ImageLab is a standalone tool which supports anyone to get started with image processing related...</sub>
 
+- [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
 - [#611](https://github.com/c2siorg/imagelab/pull/611) fix(frontend): keep border settings inside branches (#610)
 - [#609](https://github.com/c2siorg/imagelab/pull/609) fix(pipeline): measure brightness on all channels in If/Else (#608)
 - [#576](https://github.com/c2siorg/imagelab/pull/576) fix(backend): require OpenCV 4 (#572)
@@ -246,7 +247,7 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 </tr>
 </table>
 
-### 🔍 In review (17)
+### 🔍 In review (16)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -258,10 +259,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 **[kubernetes-sigs/lws](https://github.com/kubernetes-sigs/lws)**
 
 - [#1397](https://github.com/kubernetes-sigs/lws/pull/1397) docs: restore Volcano gang scheduling example
-
-**[c2siorg/imagelab](https://github.com/c2siorg/imagelab)**
-
-- [#613](https://github.com/c2siorg/imagelab/pull/613) fix(graph): compile branches with their input channels (#612)
 
 **[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)**
 
@@ -392,8 +389,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **31 merged PRs** across 15 projects
-- 🔍 **17 open PRs** in review across 13 projects
+- ✅ **32 merged PRs** across 15 projects
+- 🔍 **16 open PRs** in review across 12 projects
 
 <!-- COUNTS:END -->
 
