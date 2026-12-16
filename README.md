@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim**, **riscv-opcodes** and more. I have 16 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim** and more. I have 15 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,22 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 
 <!-- PRS:START -->
 
-### ✅ Merged (32)
+### ✅ Merged (33)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/openvinotoolkit/openvino.genai"><img src="https://github.com/openvinotoolkit.png" width="56" alt="openvino.genai" /></a>
+</td>
+<td valign="top">
+
+**[openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>Run Generative AI models with simple C++/Python API and using OpenVINO Runtime</sub>
+
+- [#5057](https://github.com/openvinotoolkit/openvino.genai/pull/5057) \[llm\_bench\] Clamp memory sampler variance at zero before sqrt
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/c2siorg/imagelab"><img src="https://github.com/c2siorg.png" width="56" alt="imagelab" /></a>
@@ -247,7 +260,7 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 </tr>
 </table>
 
-### 🔍 In review (16)
+### 🔍 In review (15)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -268,10 +281,6 @@ Most of my time goes into open source. Recent merges: **imagelab**, **headlamp**
 **[AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX)**
 
 - [#3146](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3146) Fix overflow in incrementName for long numeric suffixes
-
-**[openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai)**
-
-- [#5057](https://github.com/openvinotoolkit/openvino.genai/pull/5057) \[llm\_bench\] Clamp memory sampler variance at zero before sqrt
 
 **[docling-project/docling-core](https://github.com/docling-project/docling-core)**
 
@@ -389,8 +398,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **32 merged PRs** across 15 projects
-- 🔍 **16 open PRs** in review across 12 projects
+- ✅ **33 merged PRs** across 16 projects
+- 🔍 **15 open PRs** in review across 11 projects
 
 <!-- COUNTS:END -->
 
