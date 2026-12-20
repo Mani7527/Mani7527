@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim** and more. I have 15 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim** and more. I have 14 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -260,7 +260,7 @@ Most of my time goes into open source. Recent merges: **openvino.genai**, **imag
 </tr>
 </table>
 
-### 🔍 In review (15)
+### 🔍 In review (14)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -304,10 +304,6 @@ Most of my time goes into open source. Recent merges: **openvino.genai**, **imag
 - [#10900](https://github.com/parse-community/parse-server/pull/10900) fix: Build Cloud Function and trigger log messages only when their log level is enabled
 - [#10899](https://github.com/parse-community/parse-server/pull/10899) fix: Query constraints on objectId, sessionToken, \_rperm, \_wperm and authData skip operator validation with MongoDB
 - [#10898](https://github.com/parse-community/parse-server/pull/10898) fix: Invalid $regex query returns HTTP 500 instead of client error with MongoDB
-
-**[parse-community/parse-dashboard](https://github.com/parse-community/parse-dashboard)**
-
-- [#3532](https://github.com/parse-community/parse-dashboard/pull/3532) fix: Data browser saves an edited cell to the clicked row instead of the edited row
 
 **[asyncapi/website](https://github.com/asyncapi/website)**
 
@@ -399,7 +395,7 @@ Team project for managing student records.
 <!-- COUNTS:START -->
 
 - ✅ **33 merged PRs** across 16 projects
-- 🔍 **15 open PRs** in review across 11 projects
+- 🔍 **14 open PRs** in review across 10 projects
 
 <!-- COUNTS:END -->
 
