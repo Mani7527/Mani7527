@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge**, **riscv-isa-sim** and more. I have 14 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **lws**, **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge** and more. I have 13 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,22 @@ Most of my time goes into open source. Recent merges: **openvino.genai**, **imag
 
 <!-- PRS:START -->
 
-### ✅ Merged (33)
+### ✅ Merged (34)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/kubernetes-sigs/lws"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="lws" /></a>
+</td>
+<td valign="top">
+
+**[kubernetes-sigs/lws](https://github.com/kubernetes-sigs/lws)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>LeaderWorkerSet &amp; DisaggregatedSet: Kubernetes APIs for Distributed and Disaggregated AI Serving</sub>
+
+- [#1397](https://github.com/kubernetes-sigs/lws/pull/1397) docs: restore Volcano gang scheduling example
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/openvinotoolkit/openvino.genai"><img src="https://github.com/openvinotoolkit.png" width="56" alt="openvino.genai" /></a>
@@ -260,7 +273,7 @@ Most of my time goes into open source. Recent merges: **openvino.genai**, **imag
 </tr>
 </table>
 
-### 🔍 In review (14)
+### 🔍 In review (13)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -268,10 +281,6 @@ Most of my time goes into open source. Recent merges: **openvino.genai**, **imag
 **[riscv/riscv-opcodes](https://github.com/riscv/riscv-opcodes)**
 
 - [#451](https://github.com/riscv/riscv-opcodes/pull/451) Include Zfhmin instructions in Zfh
-
-**[kubernetes-sigs/lws](https://github.com/kubernetes-sigs/lws)**
-
-- [#1397](https://github.com/kubernetes-sigs/lws/pull/1397) docs: restore Volcano gang scheduling example
 
 **[riscv/riscv-unified-db](https://github.com/riscv/riscv-unified-db)**
 
@@ -394,8 +403,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **33 merged PRs** across 16 projects
-- 🔍 **14 open PRs** in review across 10 projects
+- ✅ **34 merged PRs** across 17 projects
+- 🔍 **13 open PRs** in review across 9 projects
 
 <!-- COUNTS:END -->
 
