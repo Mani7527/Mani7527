@@ -17,7 +17,7 @@ I'm a student at **Mirai School of Technology** who likes digging into real code
 
 <!-- ABOUT:START -->
 
-Most of my time goes into open source. Recent merges: **lws**, **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website**, **WasmEdge** and more. I have 13 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
+Most of my time goes into open source. Recent merges: **website**, **lws**, **openvino.genai**, **imagelab**, **headlamp**, **p5.js-website** and more. I have 12 PRs in review right now. Outside of that I build AI tools that run locally and full-stack web apps.
 
 <!-- ABOUT:END -->
 
@@ -31,9 +31,22 @@ Most of my time goes into open source. Recent merges: **lws**, **openvino.genai*
 
 <!-- PRS:START -->
 
-### ✅ Merged (34)
+### ✅ Merged (35)
 
 <table>
+<tr>
+<td width="80" align="center" valign="top">
+  <a href="https://github.com/asyncapi/website"><img src="https://github.com/asyncapi.png" width="56" alt="website" /></a>
+</td>
+<td valign="top">
+
+**[asyncapi/website](https://github.com/asyncapi/website)** &nbsp;·&nbsp; *1 merged*<br/>
+<sub>AsyncAPI specification website</sub>
+
+- [#5943](https://github.com/asyncapi/website/pull/5943) fix: replace placeholder metadata on community dashboard page
+
+</td>
+</tr>
 <tr>
 <td width="80" align="center" valign="top">
   <a href="https://github.com/kubernetes-sigs/lws"><img src="https://github.com/kubernetes-sigs.png" width="56" alt="lws" /></a>
@@ -273,7 +286,7 @@ Most of my time goes into open source. Recent merges: **lws**, **openvino.genai*
 </tr>
 </table>
 
-### 🔍 In review (13)
+### 🔍 In review (12)
 
 <details>
 <summary>Show open pull requests</summary>
@@ -313,10 +326,6 @@ Most of my time goes into open source. Recent merges: **lws**, **openvino.genai*
 - [#10900](https://github.com/parse-community/parse-server/pull/10900) fix: Build Cloud Function and trigger log messages only when their log level is enabled
 - [#10899](https://github.com/parse-community/parse-server/pull/10899) fix: Query constraints on objectId, sessionToken, \_rperm, \_wperm and authData skip operator validation with MongoDB
 - [#10898](https://github.com/parse-community/parse-server/pull/10898) fix: Invalid $regex query returns HTTP 500 instead of client error with MongoDB
-
-**[asyncapi/website](https://github.com/asyncapi/website)**
-
-- [#5943](https://github.com/asyncapi/website/pull/5943) fix: replace placeholder metadata on community dashboard page
 
 </details>
 
@@ -403,8 +412,8 @@ Team project for managing student records.
 
 <!-- COUNTS:START -->
 
-- ✅ **34 merged PRs** across 17 projects
-- 🔍 **13 open PRs** in review across 9 projects
+- ✅ **35 merged PRs** across 18 projects
+- 🔍 **12 open PRs** in review across 8 projects
 
 <!-- COUNTS:END -->
 
